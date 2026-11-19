@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact</title>
+    <meta
+      name="description"
+      content="Building and validate a professional multi-page website that demonstrates the complete HTML Foundations curriculum without visual-framework shortcuts."
+    />
+    <meta name="author" content="Sunday Alabi" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="pages/application.html">Apply</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Contact me</h1>
+      <p>Fill in the form below</p>
+      <h2>Send a message</h2>
+      <form method="post">
+        <fieldset>
+          <legend>Your details</legend>
+          <p>
+            <label for="fname">Full name</label><br />
+            <input type="text" id="fname" name="name" required />
+          </p>
+          <p>
+            <label for="email">Email address</label><br />
+            <input type="email" id="email" name="email" required />
+          </p>
+          <p>
+            <label for="tel">Telephone</label><br />
+            <input type="tel" id="tel" name="telephone" />
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Your enquiry</legend>
+          <p>
+            <label for="topic">Topic</label><br />
+            <select id="topic" name="topic" required>
+              <option value="">Choose a topic</option>
+              <option value="website">New website</option>
+              <option value="accessibility">Accessibility review</option>
+              <option value="mentoring">Mentoring</option>
+              <option value="other">Something else</option>
+            </select>
+          </p>
+          <fieldset>
+            <legend>Preferred way to reply</legend>
+            <p>
+              <input
+                type="radio"
+                id="reply-email"
+                name="reply"
+                value="email"
+                checked
+              />
+              <label for="reply-email">Email</label>
+            </p>
+            <p>
+              <input type="radio" id="reply-phone" name="reply" value="phone" />
+              <label for="reply-phone">Phone call</label>
+            </p>
+          </fieldset>
+          <p>
+            <label for="message">Message (10 to 500 characters)</label><br />
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              cols="50"
+              required
+              minlength="10"
+              maxlength="500"
+            ></textarea>
+          </p>
+        </fieldset>
+        <p>
+          <input
+            type="checkbox"
+            id="consent"
+            name="consent"
+            value="yes"
+            required
+          />
+          <label for="consent"
+            >I agree that my details may be used to reply to this
+            message.</label
+          >
+        </p>
+        <p>
+          <input type="checkbox" id="news" name="newsletter" value="yes" />
+          <label for="news">Send me occasional updates.</label>
+        </p>
+        <p>
+          <button type="submit">Send message</button>
+        </p>
+      </form>
+    </main>
+    <footer>
+      <p>&copy; 2026 Sunday Alabi. Built with HTML only.</p>
+    </footer>
+  </body>
+</html>

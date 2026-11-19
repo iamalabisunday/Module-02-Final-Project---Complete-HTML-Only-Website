@@ -1,0 +1,5 @@
+Sunday Alabi - Web Developer (sample CV summary)
+Replace this text with your own summary.
+Skills: semantic HTML, accessibility, Git.
+Education: introductory web development course (2024).
+Contact: iamalabisunday@gmail.com
